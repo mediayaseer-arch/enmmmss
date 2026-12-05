@@ -1,0 +1,8 @@
+{
+  "name": "Remix enmm",
+  "description": "Imported from GitHub: mediayaseer-arch/enmm",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

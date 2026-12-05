@@ -1,0 +1,19 @@
+name = "msuct-app"
+main = "worker.ts"
+compatibility_date = "2025-02-01"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+# ...
+[vars]
+ADMIN_EMAIL="mayzhz04@gmail.com"
+ADMIN_PASSWORD="mayzhz04@gmail.com"
+SUPABASE_ANON_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFpY3RuZ3FhbHlucm56ZmRoaG1pIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTQ0ODQwOTQsImV4cCI6MjExMDA2MDA5NH0.hPmPXvCJ8InHMEPi-NwHT3uI7N8GDvCfMz1EV_EfjH4"
+SUPABASE_SERVICE_ROLE_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFpY3RuZ3FhbHlucm56ZmRoaG1pIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc5NDQ4NDA5NCwiZXhwIjoyMTEwMDYwMDk0fQ.bDV0QIilGP-K-MOaxl0XrGXcATatgSCruN_yBlQlzHw"
+SUPABASE_TABLE="requests" 
+SUPABASE_URL="https://aictngqalynrnzfdhhmi.supabase.co"
+
+# ...
